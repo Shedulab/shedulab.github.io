@@ -51,7 +51,7 @@
       <header>
         <p class="eyebrow">Noti</p>
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: November 29, 2026</p>
+        <p class="updated">Last updated: December 7, 2026</p>
         <p class="nav"><a href="./index.html">Legal home</a> · <a href="./terms.html">Terms of Use</a></p>
       </header>
 
@@ -208,6 +208,7 @@
         <tbody>
           <tr><td>Supabase</td><td>Account authentication and database storage</td></tr>
           <tr><td>OpenAI</td><td>Image and scanned-document OCR and visual understanding, audio transcription, and generating summaries, flashcards, quizzes, and chat answers from the content you choose, only after you allow it in the App</td></tr>
+          <tr><td>Groq</td><td>Audio transcription only, for recordings you choose, only after you allow it in the App</td></tr>
           <tr><td>Cloudflare R2 / Amazon S3</td><td>Storage of uploaded files</td></tr>
           <tr><td>RevenueCat</td><td>Managing subscriptions and entitlements</td></tr>
           <tr><td>PostHog</td><td>Account-linked product analytics and feature-performance measurement</td></tr>
@@ -218,18 +219,29 @@
         </tbody>
       </table>
       <p>
-        <strong>AI processing (OpenAI).</strong> Noti asks for your permission in the App before it sends
-        any of your content to OpenAI, and you can withdraw this permission at any time in
-        Settings &rarr; AI data sharing. With your permission, we send only the content you choose for an
+        <strong>AI processing (OpenAI and Groq).</strong> Noti asks for your permission in the App before
+        it sends any of your content to our AI service providers, currently OpenAI and Groq, and you can withdraw this permission at any time in
+        Settings &rarr; AI permission. With your permission, we send only the content you choose for an
         AI feature: the text of documents you upload or paste, photos and scanned pages, audio
         recordings, and the messages you write in the document chat. We use OpenAI only to extract text
         and visual descriptions, transcribe audio, and generate your summaries, notes, flashcards,
         quizzes, and answers. We do not send your name, email address, account ID, or device identifiers
-        to OpenAI. OpenAI processes this content on our behalf under its API data processing terms, which
+        to OpenAI or Groq. OpenAI processes this content on our behalf under its API data processing terms, which
         provide the same or equal protection for your data as described in this Policy. OpenAI states
         that API inputs and outputs are not used to train its models unless the API customer opts in,
         and we have not opted in. OpenAI may keep abuse monitoring logs, which can include prompts,
         responses, and related metadata, for up to 30 days unless a longer period is required by law.
+      </p>
+      <p>
+        <strong>Audio transcription (Groq).</strong> If you agreed to the version of the permission that
+        names Groq, we may send the audio recordings you choose to Groq, Inc., a US company, to turn
+        them into text. We use Groq for audio transcription only; it does not receive your documents,
+        photos, or chat messages. Groq processes recordings on our behalf and under our instructions, and
+        its services agreement does not allow it to use them to train AI models. Groq may keep logs, which
+        can include the audio and its transcript, in the United States for up to 30 days for reliability
+        and to prevent abuse, unless zero data retention is turned on for our account. Its terms provide the same or equal
+        protection for your data as described in this Policy. If you have not agreed to that version,
+        your recordings are not sent to Groq.
       </p>
       <p>
         We do not authorize these providers to use your content for their own independent purposes
@@ -268,6 +280,12 @@
         systems, subject to limited retention required for legal, security, or backup purposes. Note that
         an active subscription is billed by Apple or Google and must be cancelled separately through your
         store account.
+      </p>
+      <p>
+        Purchase and subscription records held by our subscription-management provider, RevenueCat, are
+        kept after your account is deleted, for handling refunds and disputes and preventing fraud. These
+        records are linked only to a random app user ID and contain no name or email address; once your
+        account is deleted, we can no longer link that ID to you.
       </p>
       <p>
         To prevent the free allowance from being reset by deleting and re-creating an account, when an
